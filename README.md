@@ -10,7 +10,7 @@
 - Группа: SCA-25B
 - Университет: Международный университет Ала-Тоо
 - Дизайн в Figma: https://www.figma.com/design/21N1iZqY9IwHUsyW4o0HfC/WeatherNow?node-id=0-1&t=ewjA4ddtiId8H9T0-1
-- Презентация: ссылка на Google Drive
+- Презентация: https://drive.google.com/file/d/1xS2n-NiB94lgkf71jVP8LRw8GUhYPz7N/view?usp=sharing
 
 ## О проекте
 
