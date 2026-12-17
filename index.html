@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода — WeatherNow</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo"> WeatherNow</h1>
+
+    <form id="search-form" class="search" autocomplete="off">
+      <input id="city-input" type="text" placeholder="Введите город, например Бишкек" required>
+      <button type="submit" class="btn btn-primary">Найти</button>
+      <button type="button" id="geo-btn" class="btn btn-secondary" title="Моё местоположение">📍</button>
+    </form>
+  </header>
+
+  <main class="container">
+    <section class="favorites" id="favorites-section">
+      <h2>⭐ Избранное</h2>
+      <div id="favorites-list" class="chips">
+        <span class="muted">Пока пусто</span>
+      </div>
+    </section>
+
+    <p id="status" class="status" hidden></p>
+
+    <section id="weather" class="weather" hidden>
+      <div class="city-photo">
+        <img id="city-img" src="" alt="Фото города">
+        <div class="city-photo__overlay">
+          <h2 id="city-name"></h2>
+          <p id="city-country"></p>
+        </div>
+      </div>
+
+      <div class="card main-card">
+        <div class="main-card__top">
+          <div>
+            <div class="temp" id="temp"></div>
+            <div class="desc" id="desc"></div>
+          </div>
+          <div class="icon" id="icon"></div>
+        </div>
+
+        <label class="fav-toggle">
+          <input type="checkbox" id="fav-checkbox">
+          <span>В избранное</span>
+        </label>
+
+        <div class="details">
+          <div class="detail"><span>Ощущается</span><b id="feels"></b></div>
+          <div class="detail"><span>Влажность</span><b id="humidity"></b></div>
+          <div class="detail"><span>Ветер</span><b id="wind"></b></div>
+          <div class="detail"><span>Осадки</span><b id="precip"></b></div>
+        </div>
+      </div>
+
+      <div class="card advice">
+        <h3> Что надеть?</h3>
+        <ul id="advice-list"></ul>
+      </div>
+
+      <div class="card">
+        <h3>Прогноз на 5 дней</h3>
+        <div id="forecast" class="forecast"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Данные: Open-Meteo · Фото: Wikipedia
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
