@@ -9,18 +9,19 @@
 </head>
 <body>
   <header class="header">
-    <h1 class="logo"> WeatherNow</h1>
+    <h1 class="logo"><span data-icon="cloud-sun"></span> WeatherNow</h1>
 
     <form id="search-form" class="search" autocomplete="off">
       <input id="city-input" type="text" placeholder="Введите город, например Бишкек" required>
       <button type="submit" class="btn btn-primary">Найти</button>
-      <button type="button" id="geo-btn" class="btn btn-secondary" title="Моё местоположение">📍</button>
+      <button type="button" id="geo-btn" class="btn btn-secondary" title="Моё местоположение" aria-label="Моё местоположение"><span data-icon="pin"></span></button>
     </form>
   </header>
 
   <main class="container">
+    <!-- Избранные города -->
     <section class="favorites" id="favorites-section">
-      <h2>⭐ Избранное</h2>
+      <h2><span data-icon="star"></span> Избранное</h2>
       <div id="favorites-list" class="chips">
         <span class="muted">Пока пусто</span>
       </div>
@@ -28,6 +29,7 @@
 
     <p id="status" class="status" hidden></p>
 
+    <!-- Карточка погоды -->
     <section id="weather" class="weather" hidden>
       <div class="city-photo">
         <img id="city-img" src="" alt="Фото города">
@@ -59,11 +61,13 @@
         </div>
       </div>
 
+      <!-- Подсказка -->
       <div class="card advice">
-        <h3> Что надеть?</h3>
+        <h3><span data-icon="shirt"></span> Что надеть?</h3>
         <ul id="advice-list"></ul>
       </div>
 
+      <!-- Прогноз -->
       <div class="card">
         <h3>Прогноз на 5 дней</h3>
         <div id="forecast" class="forecast"></div>
