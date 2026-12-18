@@ -21,7 +21,6 @@ body {
   flex-direction: column;
 }
 
-
 .header {
   background: linear-gradient(135deg, #3b82f6, #6366f1);
   color: #fff;
@@ -63,7 +62,6 @@ body {
 .btn-secondary { background: rgba(255, 255, 255, .25); color: #fff; }
 .btn-secondary:hover { background: rgba(255, 255, 255, .4); }
 
-
 .container {
   width: 100%;
   max-width: 760px;
@@ -83,7 +81,6 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
   padding: 18px;
   margin-top: 16px;
 }
-
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
@@ -118,7 +115,6 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
 }
 .status.error { background: #fee2e2; color: #991b1b; }
 
-
 .city-photo {
   position: relative;
   margin-top: 16px;
@@ -143,7 +139,6 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
   background: linear-gradient(transparent, rgba(0, 0, 0, .65));
 }
 .city-photo__overlay h2 { font-size: 1.7rem; margin: 0; }
-
 
 .main-card__top {
   display: flex;
@@ -185,7 +180,6 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
 .detail span { display: block; font-size: .8rem; color: var(--muted); }
 .detail b { font-size: 1rem; }
 
-
 .advice { border-left: 6px solid var(--accent); }
 .advice ul { list-style: none; display: grid; gap: 8px; }
 .advice li {
@@ -193,7 +187,6 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
   padding: 10px 12px;
   border-radius: 10px;
 }
-
 
 .forecast {
   display: grid;
@@ -218,11 +211,9 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
   font-size: .85rem;
 }
 
-
 @media (max-width: 768px) {
   .city-photo { height: 200px; }
 }
-
 
 @media (max-width: 520px) {
   .logo { font-size: 1.35rem; }
@@ -241,6 +232,7 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
 
   .details { grid-template-columns: repeat(2, 1fr); }
 
+  /* прогноз — горизонтальная прокрутка */
   .forecast {
     display: flex;
     overflow-x: auto;
@@ -249,3 +241,17 @@ h3 { font-size: 1.05rem; margin-bottom: 10px; }
   }
   .day { min-width: 80px; flex: 0 0 auto; }
 }
+.ic { width: 1em; height: 1em; vertical-align: -0.125em; display: inline-block; flex: none; }
+.ic-sun, .ic-cloud-sun { color: #f59e0b; }
+.ic-rain { color: #3b82f6; }
+.ic-snow { color: #38bdf8; }
+.ic-thunder { color: #6366f1; }
+.ic-cloud, .ic-fog { color: #8294a8; }
+
+.logo .ic { width: 1.15em; height: 1.15em; margin-right: 4px; }
+h2 .ic, h3 .ic { width: 1.1em; height: 1.1em; margin-right: 4px; color: var(--accent); }
+.btn .ic { width: 22px; height: 22px; vertical-align: middle; color: #fff; }
+.icon .ic { width: 1em; height: 1em; }
+.d-icon .ic { width: 1em; height: 1em; }
+.advice li { display: flex; align-items: center; gap: 12px; }
+.advice li .ic { width: 24px; height: 24px; color: #d98a06; }
