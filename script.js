@@ -66,22 +66,22 @@ function buildAdvice(current, daily) {
   const rainChance = daily.precipitation_probability_max[0] || 0;
   const tips = [];
 
-  if (feels <= -15) tips.push("🧥 Очень холодно: пуховик, шапка, шарф, перчатки и тёплая обувь.");
-  else if (feels <= -5) tips.push("🧥 Холодно: зимняя куртка, шапка и перчатки.");
-  else if (feels <= 5) tips.push("🧥 Прохладно: тёплая куртка и шарф.");
-  else if (feels <= 15) tips.push("🧶 Свежо: лёгкая куртка или толстовка.");
-  else if (feels <= 24) tips.push("👕 Комфортно: футболка и лёгкая кофта на вечер.");
-  else if (feels <= 31) tips.push("🩳 Тепло: лёгкая одежда, шорты, головной убор.");
-  else tips.push("🥵 Жарко: максимально лёгкая одежда, пейте больше воды.");
+  if (feels <= -15) tips.push("Очень холодно: пуховик, шапка, шарф, перчатки и тёплая обувь.");
+  else if (feels <= -5) tips.push("Холодно: зимняя куртка, шапка и перчатки.");
+  else if (feels <= 5) tips.push("Прохладно: тёплая куртка и шарф.");
+  else if (feels <= 15) tips.push("Свежо: лёгкая куртка или толстовка.");
+  else if (feels <= 24) tips.push("Комфортно: футболка и лёгкая кофта на вечер.");
+  else if (feels <= 31) tips.push("Тепло: лёгкая одежда, шорты, головной убор.");
+  else tips.push("Жарко: максимально лёгкая одежда, пейте больше воды.");
 
   const isRain = (code >= 51 && code <= 67) || (code >= 80 && code <= 82) || code >= 95;
   const isSnow = (code >= 71 && code <= 77) || code === 85 || code === 86;
-  if (isRain || current.precipitation > 0) tips.push("☂️ Идёт дождь — обязательно возьмите зонт!");
-  else if (rainChance >= 50) tips.push(`☂️ Вероятность осадков ${rainChance}% — лучше взять зонт.`);
-  else if (isSnow) tips.push("🌨️ Идёт снег — наденьте непромокаемую обувь.");
-  else tips.push("😎 Зонт не нужен.");
+  if (isRain || current.precipitation > 0) tips.push("Идёт дождь — обязательно возьмите зонт!");
+  else if (rainChance >= 50) tips.push(`Вероятность осадков ${rainChance}% — лучше взять зонт.`);
+  else if (isSnow) tips.push("Идёт снег — наденьте непромокаемую обувь.");
+  else tips.push("Зонт не нужен.");
 
-  if (wind >= 10) tips.push("💨 Сильный ветер — подойдёт ветровка.");
+  if (wind >= 10) tips.push("Сильный ветер — подойдёт ветровка.");
   if (code <= 1 && feels > 20) tips.push("🕶️ Солнечно — пригодятся очки и крем от солнца.");
 
   return tips;
